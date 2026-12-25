@@ -1,0 +1,16 @@
+[package]
+name = "umu-run-gui"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "umu-run-gui"
+path = "src/main.rs"
+
+[dependencies]
+gpui-kit = "1.1"
+libc = "0.2"
+
+[profile.release]
+opt-level = 2
+strip = true
